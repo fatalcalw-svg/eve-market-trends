@@ -1,0 +1,26 @@
+# Server-specific ignores
+
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# Env / secrets
+.env
+.env.*.local
+.env.*        # keep .env.example committed
+
+# Debug / logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# Test / coverage
+coverage/
+.jest/
